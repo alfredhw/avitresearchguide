@@ -292,7 +292,7 @@ section { padding: 80px 0; }
   width: 96px; height: 96px;
   border-radius: 50%;
   background:
-    url('images/250116-alfred-wallace-web.jpg') center 22% / cover no-repeat,
+    url('250116-alfred-wallace-web.jpg') center 22% / cover no-repeat,
     linear-gradient(135deg, #B8DFC8, #E8F4ED);
   display: grid; place-items: center;
   font-family: var(--font-serif); font-size: 30px; color: var(--und-green-dark);
